@@ -11,7 +11,8 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 	}
 	return (dest);
 }
-/*dd
+
+/*
 #include<stdio.h>
 #include<string.h>
 int main()
@@ -21,11 +22,11 @@ int main()
 
 	ft_memmove(b,a,0);
 	
-	printf("ft_memmove : %s \n, b : %s \n",(char*)ft_memmove(b,a,5),b);
+	printf("ft_memmove : %s \n, b : %s \n",(char*)ft_memmove("salam",NULL,0),b);
 	
 	char *aa = NULL;
 	char bb[12];
 
-	//printf("memmove : %s \n, bb : %s \n",(char*)memmove(bb,aa,5),bb);
+	printf("memmove : %s \n, bb : %s \n",(char*)memmove("salam",NULL,3),bb);
 }
 */

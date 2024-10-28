@@ -7,8 +7,6 @@ int	ft_atoi(const char *a)
 
 	sign = 1;
 	dec = 0;
-	if (!a)
-		return (0);
 	while (*a == ' ' || (*a >= 9 && *a <= 13))
 		a++;
 	if (*a == '-')

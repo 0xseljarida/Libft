@@ -10,12 +10,11 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 	if (!s)
 		return (0);
 	if (start >= ft_strlen(s))
-	{
-		ptr = malloc(1);
-		*ptr = 0;
-		return (ptr);
-	}
-	ptr = malloc(len + 1);
+		return (ft_calloc(1, sizeof(char)));
+	if (ft_strlen(s) <= len - start)
+		ptr = malloc(ft_strlen(s) - start + 1);
+	else
+		ptr = malloc(len + 1);
 	if (!ptr)
 		return (0);
 	while (i < len && s[start + i])

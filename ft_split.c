@@ -67,6 +67,8 @@ char	**ft_split(char const *s, char c)
 	char	**arr;
 
 	arr = malloc((count_words(s, c) + 1) * sizeof(char *));
+	if (!arr)
+		return (NULL);
 	malloc_fill(arr, s, c);
 	arr[count_words(s, c)] = 0;
 	return (arr);

@@ -1,10 +1,14 @@
+#include "libft.h"
+
 char	*ft_strchr(const char *s, int c)
 {
-	while (c != *s)
+	while (*s)
 	{
-		if (!*s)
-			return (0);
+		if ((char)c == *s)
+			return ((char *) s);
 		s++;
 	}
-	return ((char *) s);
+	if ((char)c == *s)
+		return ((char *) s);
+	return (0);
 }

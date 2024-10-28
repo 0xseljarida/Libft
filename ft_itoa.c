@@ -39,6 +39,8 @@ char	*ft_itoa(int n)
 	{
 		number_of_chars++;
 		ptr = malloc(number_of_chars + 1);
+		if (!ptr)
+			return (0);
 		ptr[0] = '-';
 		l *= -1;
 	}

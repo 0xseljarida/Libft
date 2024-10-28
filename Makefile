@@ -7,11 +7,14 @@ SRCF =	ft_isalpha.c ft_isdigit.c ft_isalnum.c ft_isascii.c \
 	ft_strjoin.c ft_strtrim.c ft_split.c ft_itoa.c \
 	ft_strmapi.c ft_striteri.c ft_putchar_fd.c \
 	ft_putstr_fd.c ft_putendl_fd.c ft_putnbr_fd.c
-SRCBF = ft_lstnew ft_lstadd_front \
-	ft_striteri ft_lstsize ft_lstlast ft_lstadd_back ft_lstdelone \
-	ft_lstclear ft_lstiter ft_lstmap
+
+SRCBF = ft_lstnew_bonus.c ft_lstadd_front_bonus.c \
+	ft_lstiter_bonus.c ft_lstsize_bonus.c ft_lstlast_bonus.c \
+	ft_lstadd_back_bonus.c ft_lstdelone_bonus.c \
+	ft_lstclear_bonus.c ft_lstiter_bonus.c ft_lstmap_bonus.c
+
 OBJF = ${SRCF:.c=.o}
-OBJBF = ${OBJBF:.c=.o}
+OBJBF = ${SRCBF:.c=.o}
 NAME = libft.a
 LIBC = ar rcs
 CC = cc
@@ -21,16 +24,19 @@ WFLAGS = -Wall -Wextra -Werror
 all: ${NAME}
 
 ${NAME}: ${OBJF}
-	${LIBC} ${NAME} ${OBJF} ${OBJBF}
+	${LIBC} ${NAME} ${OBJF}
 
+bonus: all ${OBJBF}
+	${LIBC} ${NAME} ${OBJBF}
 %.o: %.c
-	${CC} ${WFLAGS} -c $^ -o $@
+	${CC} ${WFLAGS} -c $< -o $@
 
 clean:
-	${RM} ${OBJF} ${OBJSB}
+	${RM} ${OBJF} ${OBJBF}
 
 fclean: clean
-	${RM} ${NAME} ${bonus} 
+	${RM} ${NAME}
 
 re: fclean all
 
+.PHONY: all clean fclean re
