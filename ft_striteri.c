@@ -5,8 +5,6 @@ char*))
 {
 	int	i;
 
-	if (!s)
-		return ;
 	i = 0;
 	while (s[i] != '\0')
 	{

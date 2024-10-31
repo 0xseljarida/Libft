@@ -24,13 +24,3 @@ char	*ft_strtrim(char const *s1, char const *set)
 		end--;
 	return (ft_substr(s1, start, end + 1 - start));
 }
-/*
-#include<stdio.h>
-
-int main()
-{
-	char a[] = "----------";
-	char b[] = "-";
-	printf("%s",ft_strtrim(a,b));
-}
-*/

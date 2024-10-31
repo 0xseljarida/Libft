@@ -6,9 +6,3 @@ int	ft_toupper(int c)
 		c -= 32;
 	return (c);
 }
-/*
-#include<stdio.h>
-int main()
-{
-	printf("%c",ft_toupper('c'));
-}*/

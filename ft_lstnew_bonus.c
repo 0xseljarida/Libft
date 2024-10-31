@@ -11,13 +11,3 @@ t_list	*ft_lstnew(void *content)
 	new_element->next = NULL;
 	return (new_element);
 }
-/*
-#include <stdio.h>
-int main()
-{
-	char c = 'c';
-	t_list	*ptr;
-	ptr = ft_lstnew(&c);
-	printf("%c",*(char *)ptr->content);
-}
-*/

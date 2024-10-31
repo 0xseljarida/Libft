@@ -7,8 +7,6 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 	int		i;
 
 	i = 0;
-	if (!s)
-		return (0);
 	s_len = ft_strlen(s);
 	ptr = malloc(s_len + 1);
 	if (!ptr)
