@@ -6,8 +6,7 @@ t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 	t_list	*new_head;
 
 	new_head = NULL;
-	new = new_head;
-	while (lst)
+	while (lst && f && del)
 	{
 		new = ft_lstnew(f(lst->content));
 		if (!new)
