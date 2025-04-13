@@ -14,6 +14,5 @@ void	ft_lstadd_back(t_list **lst, t_list *new)
 		while (temp->next)
 			temp = temp -> next;
 		temp -> next = new;
-		new->next = NULL;
 	}
 }

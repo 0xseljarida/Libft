@@ -26,8 +26,9 @@ all: ${NAME}
 ${NAME}: ${OBJF}
 	${LIBC} ${NAME} ${OBJF}
 
-bonus: all ${OBJBF}
+bonus: ${OBJBF}
 	${LIBC} ${NAME} ${OBJBF}
+
 %.o: %.c
 	${CC} ${WFLAGS} -c $< -o $@
 

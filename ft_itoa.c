@@ -1,5 +1,4 @@
 #include "libft.h"
-#include <stdio.h>
 
 static int	digit_nbr(int n)
 {
